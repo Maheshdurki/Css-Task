@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        width: 1150px;
+        height: 520px;
+        border-width: 5px;
+        border-radius: 10px;
+        /* margin: 10px; */
+        border-color: black;
+        border-style: solid;
+        position: relative;
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5sA1sFPGF0KCH39V601_7bzWdih8lm7DQmKAd23P04EyTHPA86kQrr7P&s=10");
+        /* background-color: black; */
+      }
+      .box {
+        width: 250px;
+        height: 200px;
+        border: 3px solid black;
+        border-radius: 5px;
+        position: absolute;
+        overflow: hidden;
+
+        /* margin: 10px; */
+      }
+
+      .inside-container1 {
+        top: 20px;
+        left: 20px;
+      }
+
+      .inside-container2 {
+        top: 20px;
+        right: 20px;
+      }
+
+      .inside-container3 {
+        bottom: 20px;
+        left: 20px;
+      }
+
+      .inside-container4 {
+        bottom: 20px;
+        right: 20px;
+      }
+      .inside-container{
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+      }
+      /* body{
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkli2xdPJ2w9BmHnaqnAdNR2gIc5_XVWWCemNQGbphG_6HTScNMFZ8k78&s=10");
+      } */
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box inside-container">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd0IFAetFgcy5_0jpT8Ci4dH0gpMZg37WRsn6aikGoXg&s=10" alt="" height="200px" width="250px">
+      </div>
+      <div class="box inside-container1">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7H0-DybYvSV4wVSsy8Nj4pnWGBhpYJbN4mZgdUQVaPw&s=10"
+          alt=""
+          <!-- width="300px"
+          height="250px" -->
+        />
+      </div>
+      <div class="box inside-container2">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgv2pAnQ-E_lC2qCONuP6NiQ0h0-6AxkI14Nw8mjzlPw&s=10"
+          alt=""
+          <!-- width="300px"
+          height="250px" -->
+        />
+      </div>
+      <div class="box inside-container3">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBlAKxjZsb2qzQ7vRZru0wblkVrOa3PrZ6OZSUE36KQiGjAQvHX-IQyOA&s=10"
+          <!-- alt=""
+          width="300px"
+          height="250px" -->
+        />
+      </div>
+      <div class="box inside-container4">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuXTERT_mN3kcWefW30_YpDT_3r55CZpj_KO5TMGU3YQ&s=10"
+          alt=""
+          <!-- width="300px"
+          height="250px" -->
+        />
+      </div>
+    </div>
+  </body>
+</html>
